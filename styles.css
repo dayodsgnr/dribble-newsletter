@@ -1,0 +1,43 @@
+body {
+  text-align: center;
+  color: #121212;
+}
+
+#stadium {
+  width: 380px;
+  border: 3px solid black;
+}
+
+.p-text {
+  font-style: italic;
+  font-weight: 500;
+}
+
+#email-details {
+  margin: 30px auto 20px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px; 
+  width: 250px;
+}
+
+.button {
+  padding: 10px;
+  background-color: black;
+  color: white;
+  font-weight: bold;
+  /* width: 200px; */
+  border: none;
+}
+
+#email-input { 
+  border: 3px solid black;
+  /* width: 200px; */
+  text-align: center;
+  font-weight: 600;
+  padding: 10px;
+}
+
+a {
+  color: #121212; 
+}
